@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Usage Guide]]
 * [[Imperium API]]
   * [[Visualizers]]
 * [[Developers]]
