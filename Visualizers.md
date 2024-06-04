@@ -3,7 +3,7 @@ Insights are the panels next to game objects. They are meant to provide dynamic 
 
 Insights can be added, removed and altered dynamically, at runtime, or by other mods. Insights support inheritance, meaning the insights for the object `JesterAI` will inherit all the insights and properties from `EnemyAI`.
 
-![Entity Insights of a Jester](https://gcdnb.pbrd.co/images/J6REDbILfXCZ.png?o=1)
+![Entity Insights of a Jester](https://gcdnb.pbrd.co/images/OZk8xvV8aw60.png?o=1)
 
 ## Example
 ```csharp
