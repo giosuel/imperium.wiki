@@ -1,11 +1,17 @@
 # Project Structure
 
+## Public API
+
 | Imperium Namespace              | Description                                   |
 | ------------------------------- | --------------------------------------------- |
 | `Imperium.API`                  | The Public Imperium API                                              |
 | `Imperium.API.Visualization`    | The Visualization API                             |
 | `Imperium.API.Events`           | Game event bindings                           |
 | `Imperium.API.Resources`        | Game resource bindings                        |
+
+## Internal
+| Imperium Namespace              | Description                                   |
+| ------------------------------- | --------------------------------------------- |
 | `Imperium.Core`                 | Imperium core functionality                   |
 | `Imperium.Integration`          | Mod integration bridging classes                  |
 | `Imperium.MonoBehaviours`       | Various unity scripts used by Imperium       |
