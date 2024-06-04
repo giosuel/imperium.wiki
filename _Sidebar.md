@@ -1,3 +1,3 @@
-# - [[Home]]
+# [[Home]]
 - [[Imperium API]]
     - [[Visualizers]]
