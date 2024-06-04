@@ -3,13 +3,13 @@ Insights are the panels next to game objects. They are meant to provide dynamic 
 
 ![Entity Insights of a Jester](https://gcdnb.pbrd.co/images/J6REDbILfXCZ.png?o=1)
 
-Insights can be dynamically added, removed and adjusted at runtime or by other mods.
+Insights can be dynamically added, removed and adjusted at runtime or by other mods. Insights support inheritance, meaning the insights for the object `JesterAI` will inherit all the insights and properties from `EnemyAI`.
 
 ```csharp
 Imperium.API.Visualization.InsightsFor<EnemyAI>()
     // Sets the function that generates the name of the object.
     .SetNameGenerator(entity => entity.entityInfo.entityName)
-    // Sets the function that determines is the object is dead or not.
+    // Sets the function that determines if the object is dead or not.
     .SetIsDeadGenerator(player => entity.isEnemyDead)
     // Registers a new insight generator
     .RegisterInsight("Health", entity => $"{entity.enemyHP} HP")
