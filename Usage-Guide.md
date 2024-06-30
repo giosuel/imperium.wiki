@@ -2,9 +2,9 @@ This section of the wiki is dedicated to guides on how to use and be productive 
 
 # UI System and Keybinds
 
-Imperium is divided into multiple main interfaces that can be opened separately with the functional keys **F1** - **F8**. One UI can be opened at a time and opening another UI will result in the others being closed. This also works with the *Unity Explorer*. Many of the UIs consist of separate windows that can be collapsed if needed. It is currently not possible to re-bind any Imperium keybinds.
+Imperium is divided into multiple main interfaces that can be opened separately with the functional keys **F1** - **F8**. One UI can be opened at a time and opening another UI will result in the others being closed. This also works with the *Unity Explorer*. Many of the UIs consist of separate windows that can be collapsed if needed.
 
-| Keybind | Action                                                    |
+| Default Keybind | Action                                                    |
 | ------- | --------------------------------------------------------- |
 | F1  | Opens the Imperium control center and the object explorer. |
 | F2  | Opens the object spawning menu. |
