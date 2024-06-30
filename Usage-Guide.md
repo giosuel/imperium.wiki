@@ -6,13 +6,9 @@ Imperium is divided into multiple main interfaces that can be opened separately 
 
 | Default Keybind | Action                                                    |
 | ------- | --------------------------------------------------------- |
-| F1  | Opens the Imperium control center and the object explorer. |
-| F2  | Opens the object spawning menu. |
+| F1  | Opens the main Imperium interface. |
 | F3  | Opens the teleportation interface and the waypoint manager. |
-| F4  | Opens the weather forecaster.                             |
-| F5 | Opens the Oracle spawn prediction.                       |
-| F6    | Opens the ship navigator.                           |
-| *F7* | *Reserved for Unity Explorer* |
+| F6 | Opens the Oracle spawn prediction.                       |
 | F8 | Opens the full-screen map. |
 | T  | Toggles interactive teleportation.      |
 | F  | Toggles the Imperium freecam.                             |
@@ -20,8 +16,8 @@ Imperium is divided into multiple main interfaces that can be opened separately 
 | X | Toggles the freecam's picture-in-picture mode. |
 | Z | Toggles the employee's HUD. |
 
-# Control Panel
-The Imperium control center is the heart of Imperium. It contains the most important general settings as well as the objects explorer, that lets you view and modify the game objects in the current scene.
+# Imperium UI
+The Imperium UI is the heart of Imperium. It contains the most important general settings as well as the objects explorer, that lets you view and modify the game objects in the current scene.
  
 ![imperium-control-center](https://github.com/giosuel/imperium/blob/main/assets/imperium-control-center.png?raw=true)
 
