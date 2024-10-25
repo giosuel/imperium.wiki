@@ -14,7 +14,7 @@ Imperium is divided into multiple main interfaces that can be opened separately 
 | F  | Toggles the Imperium freecam.                             |
 | M | Toggles the Imperium minimap. |
 | X | Toggles the freecam's picture-in-picture mode. |
-| F11 | Toggles the freecam's picture-in-picture's mode fullscreen. | 
+| F11 | Toggles the freecam's picture-in-picture mode's fullscreen. | 
 | Z | Toggles the employee's HUD. |
 
 # Imperium UI
