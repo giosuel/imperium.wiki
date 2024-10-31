@@ -1,19 +1,23 @@
 # Insights API
-Insights are the panels next to game objects. They are meant to provide dynamic insights into an object's variables and state.
+Insights are a way to expose internal component values to the player at runtime. Registered insights for each object are listed in the object's insight panel. Insights support inheritance and polymorphism, meaning children of a component inherit the insights of their parent. If a child component registers an insight with a name of an insight that has already been registered in the parent, it gets overridden for that child component.
 
-Insights can be added, removed and altered dynamically, at runtime with [Unity Explorer](https://github.com/sinai-dev/UnityExplorer) or by other mods. Insights support inheritance, meaning the insights for the object `JesterAI` will inherit all the insights and properties from `EnemyAI`. Insight keys are unique, meaning registering a second Insight with an existing key will overwrite the existing insight. This also works with inheritance, but replacing an inherited property on a child object will only alter that property on the child objects.
+When active, insights panels are rendered as screen space overlays next to their corresponding game objects. Besides the insight list, they feature a title field, a subtitle field and an overlay that can be used to indicate the alive status of an object.
+
+## Working with Insights
+To manage insights, you can use the function `Imperium.API.Visualization.InsightsFor<EnemyAI>()`. This function returns an `InsightDefinition` object, that can be used to register and unregister insights, set generators and config keys. All of these functions are chainable as shown in the example below.
+
+### Generators
+Generators are functions that are provided by the developer that are used by the insight to get the title, subtitle, and more metadata properties of the component. Usually, the title (or name) is used for the object name (e.g. Entity Name) or the instance ID of the component or object.
 
 ![Entity Insights of a Jester](https://gcdnb.pbrd.co/images/OZk8xvV8aw60.png?o=1)
 
 ## Example
 ```csharp
 Imperium.API.Visualization.InsightsFor<EnemyAI>()
-    // Sets the function that generates the name of the object.
     .SetNameGenerator(entity => entity.entityInfo.entityName)
-    // Sets the function that determines if the object is dead or not.
-    .SetIsDeadGenerator(player => entity.isEnemyDead)
-    // Registers a new insight generator
+    .SetPersonalNameGenerator(entity => entity.entityInfo.entityName)
+    .SetIsDeadGenerator(entity => entity.isEnemyDead)
+    .SetPositionOverride(entity => entity.transform.position + Vector.up)
     .RegisterInsight("Health", entity => $"{entity.enemyHP} HP")
-    // Defines that this object belongs to the "Entities" category.
     .SetConfigKey("Entities");
 ```
